@@ -1,13 +1,19 @@
-# Raghav Nanda Portfolio — GitHub Pages Export
+# Raghav Nanda — Creative Director Portfolio (2026)
 
-This folder is a static, GitHub Pages–ready build of the portfolio.
+Zero-build-step, GitHub Pages–ready portfolio redesigned for Creative Director roles at multinational agencies.
 
-## Upload with GitHub’s website
+## What's Included
+- `index.html` — Editorial agency layout with interactive Lottie portrait and cinema modal
+- `styles.css` — Warm archival paper + dark cinema band design system
+- `app.js` — All case studies, video links, and social links in one clean, editable file
+- `eyes-moving.json` & `favicon-new.svg` — Preserved interactive portrait & favicon
+- `assets/img/` — High-res thumbnails extracted from your 2026 deck (OPPO, Sofisto sheet, Vatika CGI, Google Pay receipts, Monsters of My Mind, Strange Beauty)
 
-1. Create a new public GitHub repository.
-2. Extract the ZIP and upload **all extracted files and folders** to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose the `main` branch and `/ (root)`, then click **Save**.
+## Quick Customization (No Build Tools Needed)
+1. Open `app.js` to add your LinkedIn URL or CV PDF link inside `SOCIAL_LINKS` at the top of the file.
+2. Update any `scope` line inside `CASE_STUDIES` if you want to add specific team sizes or campaign metrics.
 
-GitHub will provide the live URL after deployment finishes. Keep the `assets` folder and `eyes-moving.json` beside `index.html`; the site needs them for styling, scripts and the interactive head.
+## Deploy to GitHub Pages
+1. Extract this ZIP and replace the files in your `Portfolio` repository root.
+2. Commit and push to `main`.
+3. GitHub Pages will automatically serve the updated site.

@@ -3,13 +3,305 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Creative direction, campaigns, motion, digital experiences, and the occasional unnecessary experiment." />
+    <title>Raghav Nanda — Creative Director</title>
+    <meta
+      name="description"
+      content="Raghav Nanda — Creative Director working across brand campaigns, film, motion, and interactive experiences."
+    />
     <link rel="icon" href="./favicon-new.svg" type="image/svg+xml" />
-    <title>Raghav Nanda — Creative Director + Motion Designer</title>
-    <script type="module" crossorigin src="./assets/index-BdIr_L81.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DuBN_a7L.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand-mark" href="#top" aria-label="Raghav Nanda — Home">
+          <span class="brand-initials">RN</span>
+          <span class="brand-divider">/</span>
+          <span class="brand-role">Creative Director</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#craft">Craft</a>
+          <a href="#sidequests">Sidequests</a>
+          <a href="#about">About</a>
+        </nav>
+
+        <a class="nav-cta" href="#contact">
+          Let’s talk <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Creative Director — Brand, Film &amp; Interactive
+            </p>
+            <h1 class="hero-title">
+              Hi, I’m <span class="serif-italic">Raghav.</span>
+            </h1>
+            <p class="hero-lead">
+              I lead campaigns, brand worlds, and films—and still jump into
+              motion, 3D, or code when an idea needs to be built to be believed.
+            </p>
+
+            <div class="hero-actions">
+              <button
+                class="btn btn-primary"
+                type="button"
+                data-media="showreel"
+              >
+                <span class="play-tri" aria-hidden="true">▶</span>
+                Play 60-sec reel
+              </button>
+              <a class="btn btn-ghost" href="#work">
+                Selected work <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+
+            <div class="hero-meta" aria-label="Core disciplines">
+              <span>Brand Worlds</span>
+              <span>Campaigns &amp; Film</span>
+              <span>Motion &amp; CGI Direction</span>
+              <span>Interactive Prototyping</span>
+            </div>
+          </div>
+
+          <div
+            class="hero-specimen"
+            role="img"
+            aria-label="Illustrated portrait of Raghav Nanda whose eyes follow your cursor"
+          >
+            <div class="specimen-top">
+              <span class="mono-tag">FIG. 00 / INTERACTIVE PORTRAIT</span>
+              <span class="mono-tag live-pill">● LIVE GAZE</span>
+            </div>
+            <div class="specimen-stage">
+              <div id="eyes-lottie" class="hero-eyes" aria-hidden="true"></div>
+            </div>
+            <div class="specimen-footer">
+              <div class="pillar-row">
+                <span>01 THINK</span>
+                <span>02 DIRECT</span>
+                <span>03 MAKE</span>
+              </div>
+              <p class="gaze-hint">I’m looking. Move or tap around.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SELECTED WORK -->
+      <section class="section work-section" id="work">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Selected Work
+              </p>
+              <h2 class="section-title">
+                Five ways of solving a problem.<br />
+                <span class="serif-italic muted-italic"
+                  >Not five ways of using Blender.</span
+                >
+              </h2>
+            </div>
+            <p class="section-index mono-tag">01 — 05 / CASE STUDIES</p>
+          </div>
+
+          <div id="projects-root" class="projects-stack"></div>
+        </div>
+      </section>
+
+      <!-- CRAFT & FORMAT EXTENSIONS (DARK CINEMA BAND) -->
+      <section class="section craft-section" id="craft">
+        <div class="container">
+          <div class="section-header section-header-dark">
+            <div>
+              <p class="eyebrow eyebrow-dark">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Craft &amp; Format Extensions
+              </p>
+              <h2 class="section-title">
+                And sometimes, I just
+                <span class="serif-italic">make things move.</span>
+              </h2>
+            </div>
+            <p class="section-note">
+              Print-to-film extensions, CGI teasers, and social craft directed
+              and built in Blender and After Effects.
+            </p>
+          </div>
+
+          <div id="craft-root" class="craft-grid"></div>
+        </div>
+      </section>
+
+      <!-- SIDEQUESTS -->
+      <section class="section sidequests-section" id="sidequests">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Sidequests
+              </p>
+              <h2 class="section-title">
+                Things I made because<br />
+                <span class="serif-italic muted-italic"
+                  >the question wouldn’t leave.</span
+                >
+              </h2>
+            </div>
+            <p class="section-note">
+              Spec stunts, tactile craft experiments, and published personal IP.
+            </p>
+          </div>
+
+          <div id="sidequests-root" class="sidequests-grid"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-left">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              About
+            </p>
+            <h2 class="about-title">
+              A recovering Computer Engineer who kept making things
+              <span class="serif-italic">until the job titles caught up.</span>
+            </h2>
+          </div>
+
+          <div class="about-right">
+            <p class="about-body">
+              I’m a Creative Director working across brand campaigns, films,
+              digital products, and visual storytelling. Starting out in
+              computer engineering left me equally obsessed with how things work
+              and how they make people feel—which means I’m just as comfortable
+              leading a pitch and directing a team as I am jumping into Blender,
+              After Effects, or code to prove an idea works before a client has
+              to imagine it.
+            </p>
+            <p class="about-body">
+              I’m drawn to ideas that are simple at their core, unexpected in
+              execution, and flexible enough to travel from a newspaper ad to a
+              film, a conference booth, or a browser game.
+            </p>
+
+            <div class="principles-block">
+              <p class="mono-label">FOUR THINGS I BELIEVE</p>
+              <ol class="principles-list">
+                <li>Ideas should survive outside a deck.</li>
+                <li>Motion should communicate, not decorate.</li>
+                <li>The internet should be more fun.</li>
+                <li>The best creative directors still make things sometimes.</li>
+              </ol>
+            </div>
+
+            <div class="capabilities-block">
+              <p class="mono-label">CAPABILITIES</p>
+              <div class="capability-pills">
+                <span>Campaign Strategy</span>
+                <span>Creative Direction</span>
+                <span>Film &amp; Scriptwriting</span>
+                <span>Brand Worlds</span>
+                <span>Motion &amp; CGI Direction</span>
+                <span>Interactive Prototyping</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-top">
+          <p class="eyebrow eyebrow-dark">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Available for Creative Director Roles
+          </p>
+          <h2 class="footer-title">
+            Got a brief? A weird idea?
+            <span class="serif-italic">Both?</span>
+          </h2>
+
+          <div class="footer-contact-row">
+            <a
+              class="footer-email"
+              href="mailto:raghav95nanda@gmail.com"
+            >
+              raghav95nanda@gmail.com
+            </a>
+            <button
+              class="copy-btn"
+              id="copy-email-btn"
+              type="button"
+              data-email="raghav95nanda@gmail.com"
+            >
+              Copy email
+            </button>
+          </div>
+
+          <div class="footer-links" id="footer-links"></div>
+        </div>
+
+        <div class="footer-bottom">
+          <span class="mono-tag">RAGHAV NANDA · 2026</span>
+          <span class="mono-tag"
+            >CREATIVE DIRECTION / FILM / OCCASIONALLY STRANGE THINGS</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- MEDIA MODAL -->
+    <div
+      class="modal-backdrop"
+      id="media-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-shell" id="modal-shell">
+        <div class="modal-bar">
+          <div>
+            <p class="modal-kicker mono-tag" id="modal-kicker"></p>
+            <h3 class="modal-title" id="modal-title"></h3>
+          </div>
+          <button
+            class="modal-close"
+            id="modal-close"
+            type="button"
+            aria-label="Close viewer"
+          >
+            Close ✕
+          </button>
+        </div>
+        <div class="modal-stage" id="modal-stage"></div>
+        <p class="modal-caption" id="modal-caption"></p>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="./app.js"></script>
   </body>
 </html>
